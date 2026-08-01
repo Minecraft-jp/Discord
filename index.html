@@ -1,11 +1,13 @@
 <!DOCTYPE html>
 <html lang="ja">
 <head>
+<link rel="manifest" href="https://github.com/Minecraft-jp/ABC/raw/refs/heads/main/icon.js"/>
+<link rel="icon" sizes="32x32" type="image/png" href="https://github.com/Minecraft-jp/Haha/raw/refs/heads/main/32%C3%9732.png"/>
+<link rel="icon" sizes="16x16" type="image/png" href="https://github.com/Minecraft-jp/Haha/raw/refs/heads/main/16%C3%9716.png"/>
+<link rel="icon" href="https://github.com/Minecraft-jp/Haha/raw/refs/heads/main/48%C3%9748.ico"/>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
-    <title>CinemaStream - Ultimate Video Player</title>
-    <link class="rounded-full" rel="icon" type="image/png" href="image.png">
-    
+    <title>Discord - GVN</title>
     <!-- 映画・動画配信サービスで人気の縦長フォント (Bebas Neue) -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -440,7 +442,7 @@
 
         <footer id="mainFooter" class="bg-brandHeader border-t border-brandBorder py-6 mt-8 transition-all duration-500">
             <div class="max-w-7xl mx-auto px-4 text-center space-y-1">
-                <p class="text-xs text-brandMuted">&copy; 2026 The Jc & Jk sample Perfect Collection</p>
+                <p class="text-xs text-brandMuted">&copy; 2026 <a href="https://minecraft-jp.github.io/GVN-Organization/" target="_blank" class="gradient underline font-bold hover:opacity-80 transition-opacity">GVN Organization</a>\nCopyright ©︎ GVN ORG</p>
             </div>
         </footer>
     </div>
@@ -734,7 +736,7 @@
     <script>
         // ====================================================================================
         // アプリ固有のID（この名前を変更すると、別のサイト・別のアプリとしてローカルストレージが独立します）
-        window.APP_UNIQUE_ID = "Site_A";
+        window.APP_UNIQUE_ID = "SiteDiscord";
         // ====================================================================================
     </script>
 
@@ -901,11 +903,17 @@
 
         // ここがご指定のパスワードやデータ構造の元の完全な状態です
         const dummyLocalDB = [
-            { username: "Sigh", password: "hahdhdhejjejdjj28¥:¥;¥388:¥.¥.¥:!291uwujd" }
+            { username: "櫻井結太", password: "7k#B9vP2@mR5zLwQ" },
+            { username: "髙橋浬", password: "HK~kEf|zFji,MU8U/4$$a2R8Ruu$!7" },
+            { username: "ピンゴリ", password: "Pingoli" },
+            { username: "とある人", password: "Jk9-mP3*zL5#bR7$w" }
         ];
 
         const externalLinks = [
-             { no: 1, title: "The._.Sigh", url: "https://minecraft-jp.github.io/The._.Sigh/", icon: "", color: "white", borderColor: "blue" }
+            { no: 1, title: "ななにー", url: "https://minecraft-jp.github.io/Nanani-URL-Shortener/", icon: "", color: "white", borderColor: "#ec4899" },
+           { no: 2, title: "素人", url: "https://minecraft-jp.github.io/Sirouto/", icon: "", color: "white", borderColor: "#ec4899" },
+           { no: 3, title: "Discord", url: "https://minecraft-jp.github.io/Discord/", icon: "", color: "white", borderColor: "#ec4899" },
+           { no: 4, title: "ダンス", url: "https://minecraft-jp.github.io/Dance/", icon: "", color: "white", borderColor: "#ec4899" }
         ];
 
         let currentUser = null;
@@ -1314,31 +1322,7 @@
 
         // ================= データ構造 (動画と画像の混在) =================
         const videos = [
-            { 
-                id: 1, 
-                type: "video",
-                title: "友達のちんぽ", 
-                url: "https://fly19.gigafile.nu/view_data.php?file=1106-0b6615c7284a53d698966eae4e542de5&path=./upload/E/1106-0b6615c7284a53d698966eae4e542de5/IMG_6896.mov", 
-                thumbnail: "https://github.com/Minecraft-jp/Haha/raw/refs/heads/main/photo-output.png", 
-                duration: "0:25", 
-                date: "2026/07/28", 
-                desc: "管理者が友達の服を無理やり脱がせた動画。\n#jc #友達 #ちんこ #勃起 #1 " 
-            },
-            { 
-                id: 2, 
-                type: "image", 
-                title: "[アップデート] 写真ギャラリー機能を追加しました", 
-                images: [
-                    "https://images.unsplash.com/photo-1682687982501-1e5898cb8f18?q=80&w=2070&auto=format&fit=crop",
-                    "https://images.unsplash.com/photo-1682687220063-4742bd7fd538?q=80&w=2070&auto=format&fit=crop",
-                    "https://images.unsplash.com/photo-1682695796254-12bf20875cce?q=80&w=2070&auto=format&fit=crop",
-                    "https://images.unsplash.com/photo-1682687982185-531d09ec56fc?q=80&w=2070&auto=format&fit=crop"
-                ],
-                thumbnail: "https://images.unsplash.com/photo-1682687982501-1e5898cb8f18?q=80&w=400&auto=format&fit=crop", 
-                duration: "4枚", 
-                date: "2026/07/30", 
-                desc: "複数枚の画像をスワイプで閲覧できる機能が追加されました。\nPCの場合は画像上の左右の矢印ボタンか、キーボードの [←][→] キーでも操作できます。\nスマホの場合は画像を左右にスワイプしてください。\n#新機能 #写真 #ギャラリー #スワイプ対応" 
-            }
+
         ];
 
         let activeId = 1;
@@ -1610,7 +1594,7 @@
             const finalShareUrl = `https://minecraft-jp.github.io/The._.Sigh/`;
             if (navigator.share) {
                 try {
-                    await navigator.share({ title: "ななにー流出", text: "ななにー流出", url: finalShareUrl });
+                    await navigator.share({ title: "", text: "", url: finalShareUrl });
                     showToast("共有メニューを開きました", 'share');
                 } catch (error) {}
             } else {
