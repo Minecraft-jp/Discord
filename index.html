@@ -1,7 +1,7 @@
 <!DOCTYPE html>
 <html lang="ja">
 <head>
-<link rel="manifest" href="https://github.com/Minecraft-jp/ABC/raw/refs/heads/main/icon.js"/>
+<link rel="manifest" href="https://raw.githubusercontent.com/Minecraft-jp/ABC/refs/heads/main/manifest-mobile-web-player.a1ddf51c.json"/>
 <link rel="icon" sizes="32x32" type="image/png" href="https://github.com/Minecraft-jp/Haha/raw/refs/heads/main/32%C3%9732.png"/>
 <link rel="icon" sizes="16x16" type="image/png" href="https://github.com/Minecraft-jp/Haha/raw/refs/heads/main/16%C3%9716.png"/>
 <link rel="icon" href="https://github.com/Minecraft-jp/Haha/raw/refs/heads/main/48%C3%9748.ico"/>
@@ -442,7 +442,7 @@
 
         <footer id="mainFooter" class="bg-brandHeader border-t border-brandBorder py-6 mt-8 transition-all duration-500">
             <div class="max-w-7xl mx-auto px-4 text-center space-y-1">
-                <p class="text-xs text-brandMuted">&copy; 2026 <a href="https://minecraft-jp.github.io/GVN-Organization/" target="_blank" class="gradient underline font-bold hover:opacity-80 transition-opacity">GVN Organization</a>\nCopyright ©︎ GVN ORG</p>
+                <p class="text-xs text-brandMuted">&copy; ©︎ 2026 Discord - <a href="https://minecraft-jp.github.io/GVN-Organization/" target="_blank" class="gradient underline font-bold hover:opacity-80 transition-opacity">GVN ORG</a></p>
             </div>
         </footer>
     </div>
@@ -1591,10 +1591,10 @@
         }
 
         async function shareVideo() {
-            const finalShareUrl = `https://minecraft-jp.github.io/The._.Sigh/`;
+            const finalShareUrl = `https://minecraft-jp.github.io/Discord/`;
             if (navigator.share) {
                 try {
-                    await navigator.share({ title: "", text: "", url: finalShareUrl });
+                    await navigator.share({ title: "Discord - GVN", text: "Discord - GVN", url: finalShareUrl });
                     showToast("共有メニューを開きました", 'share');
                 } catch (error) {}
             } else {
